@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-11-30 03:03:26 Bangladesh Standard Time
-# Sources: 8 | Channels: 34 | Groups: 3
+# Generated: 2026-11-30 08:49:04 Bangladesh Standard Time
+# Sources: 8 | Channels: 39 | Groups: 5
 
 
 #SOURCE-TITLE:HimelOp
@@ -69,27 +69,37 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HSKYHWMR" tvg-name="Como vs. Juventus" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.50ce0448-e9ca-40b4-8941-e8f8b5d42f56/6/BOXART-16X9/en-US/1920x1080._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Como vs. Juventus
+#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
-#EXTINF:-1 tvg-id="B0HN8Z54MJ" tvg-name="QMJHL Hockey: Charlottetown Islanders vs Rouyn-Noranda Huskies" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.0f7f947b-ad00-4611-b2c5-ec0d653e7c82/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",QMJHL Hockey: Charlottetown Islanders vs Rouyn-Noranda Huskies
+#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd
+#EXTINF:-1 tvg-id="B0HLX3Y441" tvg-name="F1 Academy-2026: Las Vegas group-title="Prime Video", Qualifying" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9289cc8d-1ac8-4033-baa8-3c0383712b5c/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",F1 Academy-2026: Las Vegas, Qualifying
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kxpg5rl6v6/out/v1/8f60215ae257441e8b1cbe44c31839b1/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPNYLZ34" tvg-name="Triton Poker Series Cyprus-$100K PLO Main Event" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.19b43a5d-353b-42e7-8617-5f67c864476c/4/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Triton Poker Series Cyprus-$100K PLO Main Event
+#KODIPROP:inputstream.adaptive.license_key=609d795905904705028ef54653019af7:2c791eb611e57a7d7f203022bc1b9ba3
+https://ABBJIYEAAAAAAAAMB6GIFSRPEE3NJ.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprIJiuBhprDNIuA2pjbG91ZGZyb250AngoZmlkOjAxYTIyYTE1LTA1ZDYtNzU1Ni1hNzkxLTM2Mjc1ZTNiZjUxYxkBOKEFoQJ4My9kN3ZwenZ2YjVkL291dC92MS80MGY1M2M3Y2JjOTU0OThkYjNhZmQwODFjMzc3ZDc3Nlggyg0F5h9n1eKggDfNuuyr05bqrQmPyZcaIuzB6y96Ffw/PDX/1776219fd5214a9b8b7911390b010794/v1/dash/159325541587/imdb_amagi_amzn1_dv_live_csid_83a10cd1-8e37-4ec7-845f-bfa744c7c933_us-west-2_pdx_dash_h264/startover/clients/dash/manipulated-manifest-pdx-prod/enc/d7vpzvvb5d/out/v1/40f53c7cbc95498db3afd081c377d776/234498d6-d1f2-400e-a368-526d06d8bee5-cenc.mpd?aws.sessionId=f56852aa-47b4-4245-82da-eeffa31dc6bb
+
+#SOURCE-TITLE:Sony Liv
+#EXTINF:-1 tvg-id="1090557402_ENG" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - 30 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58
+#EXTINF:-1 tvg-id="1090557402_HIN" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - 30 Nov 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58
+#EXTINF:-1 tvg-id="1090557402_KAN" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - 30 Nov 2026 [KAN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58
+#EXTINF:-1 tvg-id="1090557402_TAM" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - 30 Nov 2026 [TAM]
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58
+#EXTINF:-1 tvg-id="1090557402_TEL" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - 30 Nov 2026 [TEL]
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796046793~acl=/*~id=56876055676991589234113995858715~hmac=032aa8f26031a091072110e525336c2c574e89ed8f8f047b469cbf244c619d58
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 4 - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796055111~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=a61f168bf211ed0f69169b9187e3f13b9a8509e3a46f543dc0c228adad8c6e82
+
+#SOURCE-TITLE:Willow Events
+#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0bd0136d2728be3d6506cfe054a3fd59:27ae4995704be63440c0dcb001b2abbd
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd
-#EXTINF:-1 tvg-id="B0HPT43SZ2" tvg-name="Vermont vs. Hofstra" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a8fc0f7-763a-4700-bd53-1a874f02ce85/2/BOXART-16X9/en-US/1920x1080._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Vermont vs. Hofstra
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd
