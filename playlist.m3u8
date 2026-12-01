@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-01 09:24:43 Bangladesh Standard Time
-# Sources: 8 | Channels: 37 | Groups: 4
+# Generated: 2026-12-02 03:43:11 Bangladesh Standard Time
+# Sources: 8 | Channels: 31 | Groups: 3
 
 
 #SOURCE-TITLE:HimelOp
@@ -68,24 +68,10 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 #EXTINF:-1 tvg-chno="28" tvg-name="Willow Sports" group-title="Personal-Collection",Willow Sports
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
-#SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090557608_ENG" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796136610~acl=/*~id=40300631807050198250078796486591~hmac=86a94dfa6bbd90a86935afb911ef1c4843205b762bf89211fba256d1ec74f0e7
-#EXTINF:-1 tvg-id="1090557608_HIN" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796136610~acl=/*~id=40300631807050198250078796486591~hmac=86a94dfa6bbd90a86935afb911ef1c4843205b762bf89211fba256d1ec74f0e7
-#EXTINF:-1 tvg-id="1090557608_KAN" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [KAN]
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_3011/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796136610~acl=/*~id=40300631807050198250078796486591~hmac=86a94dfa6bbd90a86935afb911ef1c4843205b762bf89211fba256d1ec74f0e7
-#EXTINF:-1 tvg-id="1090557608_TAM" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [TAM]
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_3011/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796136610~acl=/*~id=40300631807050198250078796486591~hmac=86a94dfa6bbd90a86935afb911ef1c4843205b762bf89211fba256d1ec74f0e7
-#EXTINF:-1 tvg-id="1090557608_TEL" tvg-name="2nd Test - Day 5 - 1 Dec 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - 1 Dec 2026 [TEL]
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_3011/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796136610~acl=/*~id=40300631807050198250078796486591~hmac=86a94dfa6bbd90a86935afb911ef1c4843205b762bf89211fba256d1ec74f0e7
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029915/1795588181010383_NZ_vs_IND_2nd_Test_Day5_landscape_thumb.jpg" group-title="Sony Liv",2nd Test - Day 5 - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-INDNZ/master.m3u8?hdnea=exp=1796145235~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3f3fe5c7a4cfd71fe14f56c86e669ce4f929f2f58c31d69af981335dcc3d7092
-
-#SOURCE-TITLE:Willow Events
-#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/15/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#SOURCE-TITLE:Prime Video
+#EXTINF:-1 tvg-id="B0HRKY72PF" tvg-name="Internazionale vs. Genoa" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.148e76f2-45c9-4f8c-ba7a-3f60fcefe7b6/4/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Internazionale vs. Genoa
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=43791556ff6b879056f156ce170c4597:940301c0276c3ff783397a48d3d2f43b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kucf2h1t9d/out/v1/6507895d82844936aa867ed310affcce/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
