@@ -1,7 +1,7 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2026-12-17 21:55:49 Bangladesh Standard Time
-# Sources: 8 | Channels: 38 | Groups: 5
+# Generated: 2026-12-18 02:13:13 Bangladesh Standard Time
+# Sources: 8 | Channels: 48 | Groups: 4
 
 
 #SOURCE-TITLE:HimelOp
@@ -69,39 +69,49 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Prime Video
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
+#EXTINF:-1 tvg-id="B0HRM9TPV9" tvg-name="Fleetwood vs. Everton" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.49451664-1efd-4cd3-b7a3-d6f5d715fbd6/4/BOXART-16X9/en-US/1920x1080._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="Prime Video Sports",Fleetwood vs. Everton
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-#EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="B0HV477XB2" tvg-name="Real Madrid vs. Valencia Basket" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.14e8f4cb-9fe9-4a56-8815-b56c8de4d250/4/BOXART-16X9/en-US._UR1920 group-title="Prime Video",1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="Prime Video Sports",Real Madrid vs. Valencia Basket
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
 
 #SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090559618_BEN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Sony Liv",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797562638~acl=/*~id=44123213709482561701736191372559~hmac=0d54e9597d8e979ae7fa1d93eff407e97fbf8d3bccc95b52c6ae2774b89ff28e
-#EXTINF:-1 tvg-id="1090559618_ENG" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Sony Liv",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797562638~acl=/*~id=44123213709482561701736191372559~hmac=0d54e9597d8e979ae7fa1d93eff407e97fbf8d3bccc95b52c6ae2774b89ff28e
-#EXTINF:-1 tvg-id="1090559618_HIN" tvg-name="Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Sony Liv",Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]
-https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797562638~acl=/*~id=44123213709482561701736191372559~hmac=0d54e9597d8e979ae7fa1d93eff407e97fbf8d3bccc95b52c6ae2774b89ff28e
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg" group-title="Sony Liv",Bengaluru FC vs East Bengal FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797572632~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=984b710b17b20cb9c2967707b70cc40b067e87d7082240098573b5b2f1a105e7
-
-#SOURCE-TITLE:Willow Events
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/3/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-#EXTINF:-1 tvg-id="B0HKFMFNVB" tvg-name="International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920 group-title="Willow Events",1080_.jpeg" group-title="Cricket",International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796258334000956_UECL26_MD6_AFC_Ajax_vs_Getafe_CF_landscape_thumb.jpg" group-title="Sony Liv",AFC Ajax vs Getafe CF - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120303/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796259062000956_UECL26_MD6_AS_Monaco_vs_Lincoln_Red_Imps_FC_landscape_thumb.jpg" group-title="Sony Liv",AS Monaco vs Lincoln Red Imps FC - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120304/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796256392000956_UECL26_MD6_Atalanta_BC_vs_Mjallby_AIF_landscape_thumb.jpg" group-title="Sony Liv",Atalanta BC vs Mjällby AIF - MD 6 - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2037140/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796260464000956_UECL26_MD6_FC_Midtjylland_vs_HNK_Hajduk_Split_landscape_thumb.jpg" group-title="Sony Liv",FC Midtjylland vs HNK Hajduk Split - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094589/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796331384000956_UECL26_MD6_FC_Nordsjaelland_vs_KuPS_Kuopio_landscape_thumb.jpg" group-title="Sony Liv",FC Nordsjælland vs KuPS Kuopio - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120302/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969542021199_UECL26_MD6_Twente_vs_Almaty_landscape_thumb.jpg" group-title="Sony Liv",FC Twente vs FC Kairat Almaty - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120301/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969554450439_UECL26_MD6_FKBorac_vs_RigaFC_landscape_thumb.jpg" group-title="Sony Liv",FK Borac vs Riga FC - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120300/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969509498469_UECL26_MD6_Zvezda_vs_Trabzonspor_landscape_thumb.jpg" group-title="Sony Liv",FK Crvena Zvezda vs Trabzonspor A.Ş. - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2037139/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796327088000956_UECL26_MD6_FK_Jablonec_vs_FC_Iberia_landscape_thumb.jpg" group-title="Sony Liv",FK Jablonec vs FC Iberia - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2037141/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969560571039_UECL26_MD6_Zalgiris_vs_Freiburg_landscape_thumb.jpg" group-title="Sony Liv",FK Kauno Žalgiris vs SC Freiburg - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2018458/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313070000956_UECL26_MD6_KAA_Gent_vs_SK_Brann_landscape_thumb.jpg" group-title="Sony Liv",KAA Gent vs SK Brann - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022316/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-id="1090559634_ENG" tvg-name="Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Sony Liv",Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797580811~acl=/*~id=24582064114681800935232602109707~hmac=8d73d1ca83410c8d715da0f559a4d6b86af4bc541faeb4b41ce68be6fa89d152
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Sony Liv",Panathinaikos FC vs Brighton & Hove Albion - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022317/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030945/17969557002369_UECL26_MD6_Sofia_vs_Thun_landscape_thumb.jpg" group-title="Sony Liv",PFC CSKA Sofia vs FC Thun - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2094587/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796257380000956_UECL26_MD6_SC_Braga_vs_KF_Egnatia_landscape_thumb.jpg" group-title="Sony Liv",SC Braga vs KF Egnatia - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2022320/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796321558000956_UECL26_MD6_Universitatea_Craiova_vs_FCCopenhagen_landscape_thumb.jpg" group-title="Sony Liv",Universitatea Craiova vs F.C. Copenhagen - UEFA Conference League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2018457/footlive1712/ENG/master.m3u8?hdnea=exp=1797586975~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=06bec7695f49a635bbe9e0884a319825e67c74e1dd55f5201ec512195affa5f1
