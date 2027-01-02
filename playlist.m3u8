@@ -1,6 +1,6 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2027-01-02 05:15:33 Bangladesh Standard Time
+# Generated: 2027-01-02 09:34:01 Bangladesh Standard Time
 # Sources: 8 | Channels: 32 | Groups: 3
 
 
@@ -69,7 +69,7 @@ https://qp-pldt-live-bpk-ucd-prod.akamaized.net/bpk-tv/fifa_ppv1/default/index.m
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?%7CdrmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 #SOURCE-TITLE:Sony Liv
-#EXTINF:-1 tvg-id="1090561236_ENG" tvg-name="Day 2 - 2 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - 2 Jan 2027 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798887053~acl=/*~id=33938036096735028836810508428632~hmac=f7df5e13ebbe0ef33da27610c3d5531e3ac27de4ec7625c624bba6b9c493df82
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - United Cup 2027
-https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798893767~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3c572844c9123204fd4d6e9c4038568b84f731841de90cdfd4b9924efea40bef
+#EXTINF:-1 tvg-id="1090561236_ENG" tvg-name="Day 2 - 2 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - 2 Jan 2027 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798901581~acl=/*~id=31088389888990590807921390657125~hmac=6bf54243b88e0cd876de6abb20f1c77b72eb67e8dd49123365eef869d6fe775f
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - United Cup 2027
+https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798909979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=438d2867722f9d80803f418dd303a7991c977425edafdd2926ec4c5822181ae7
