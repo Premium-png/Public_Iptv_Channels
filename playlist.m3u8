@@ -1,6 +1,6 @@
 #EXTM3U
 # Merged by EftyNur
-# Generated: 2027-01-02 09:34:01 Bangladesh Standard Time
+# Generated: 2027-01-02 16:59:31 Bangladesh Standard Time
 # Sources: 8 | Channels: 32 | Groups: 3
 
 
@@ -70,6 +70,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 
 #SOURCE-TITLE:Sony Liv
 #EXTINF:-1 tvg-id="1090561236_ENG" tvg-name="Day 2 - 2 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - 2 Jan 2027 [ENG]
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798901581~acl=/*~id=31088389888990590807921390657125~hmac=6bf54243b88e0cd876de6abb20f1c77b72eb67e8dd49123365eef869d6fe775f
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798927056~acl=/*~id=47060599748393253403354982726748~hmac=bf671e19e7d4e5a80b0b66331d8a5a2fd163bc1e74885a00874f9b7371a8af70
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Sony Liv",Day 2 - United Cup 2027
-https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798909979~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=438d2867722f9d80803f418dd303a7991c977425edafdd2926ec4c5822181ae7
+https://sonydaimenew.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/master.m3u8?hdnea=exp=1798936912~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=27c499f56a423344af069aa9e09643a24eab7d0759a7e494960ecf7c50f4b6bc
